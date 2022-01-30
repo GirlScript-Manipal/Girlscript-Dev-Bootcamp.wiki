@@ -4,9 +4,8 @@ You can install it from [website](https://code.visualstudio.com/)
 
 # Task 2: Set up this repo on your computer and understand Git basics
 
-* Open Terminal.
-* Clone the repository using  `git clone https://github.com/AKh-47/IECSE-Web-Winter-20.git`
-* Move to this directory using `cd IECSE-Web-Winter-20`
+* Open Terminal and clone the repository using  `git clone https://github.com/GirlScript-Manipal/Girlscript-Dev-Bootcamp.git`
+* Move to this directory using `cd Girlscript-Dev-Bootcamp`
 
 * Create a new branch with your name using the command `git checkout -b <branch-name>`, with branch name in format <first-name>"-"<last-name>. eg.- `git checkout -b <your-name-here>`
 
