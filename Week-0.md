@@ -17,7 +17,7 @@ You can install it from [website](https://code.visualstudio.com/)
 
 * Make Sure to switch back to your own branch after viewing the solutions
 
-# Task Submission 
+Task Submission:
 
 * Open Git Bash in your project folder and run the following commands to make a folder for each week<br/>
 Example:
@@ -43,4 +43,3 @@ git push origin <branch-name>
 
 * All tasks will be posted on the [wiki](https://github.com/GirlScript-Manipal/Girlscript-Dev-Bootcamp)
 
-# Task 3: Learn HTML/CSS
