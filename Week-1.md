@@ -41,5 +41,4 @@ git commit -m "message"
 git push origin <branch-name>
 ```
 
-* All tasks will be posted on the [wiki](https://github.com/GirlScript-Manipal/Girlscript-Dev-Bootcamp)
 
