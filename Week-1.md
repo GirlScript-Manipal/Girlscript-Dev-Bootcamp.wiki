@@ -64,3 +64,6 @@ General Idea of what I expect:
 Suggestion:
 
 <img src="https://github.com/GirlScript-Manipal/Girlscript-Dev-Bootcamp/blob/main/layoutsuggestion.png" alt="Layout Suggestion"/>
+
+
+This layout is just a suggestion and does not have to be strictly adhered to. Be creative and have fun with it :) Do as much as you can and ping me in case of any doubts.
