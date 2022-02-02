@@ -63,4 +63,4 @@ General Idea of what I expect:
 
 Suggestion:
 
-<img src="./layoutsuggestion.png" alt="Layout Suggestion"/>
+<img src="https://github.com/GirlScript-Manipal/Girlscript-Dev-Bootcamp/blob/main/layoutsuggestion.png" alt="Layout Suggestion"/>
