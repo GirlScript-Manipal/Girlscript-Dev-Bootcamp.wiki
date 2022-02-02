@@ -40,5 +40,27 @@ git add .	// adds all files and subfolders to be committed in the current direct
 git commit -m "message"
 git push origin <branch-name>
 ```
+# Task 3: Learn HTML, CSS
 
+Watch these videos at 1.5x and try out some of these in VS Code.
 
+HTML- [https://youtu.be/UB1O30fR-EE](https://youtu.be/UB1O30fR-EE)
+
+CSS- [https://youtu.be/yfoY53QXEnI](https://youtu.be/yfoY53QXEnI)
+
+In general, you will pick up a lot of the how-tos of HTML and CSS as you make stuff and end up having to google a gazillion times. For that, it's good to have [w3schools](https://www.w3schools.com/html/default.asp) on hand
+
+# Task 4: Project with HTML, CSS
+
+Make a single page advertising Girlscript Winter Mentorship Bootcamp.
+
+General Idea of what I expect:
+* Heading on top
+* About section with logo 
+* Logo of GS or any image you like
+* Form below with three (or more) input fields for name, phone number, GitHub Id
+* Submit button
+
+Suggestion:
+
+<img src="layoutsuggestion.png" alt="Layout Suggestion"/>
