@@ -63,4 +63,4 @@ General Idea of what I expect:
 
 Suggestion:
 
-<img src="layoutsuggestion.png" alt="Layout Suggestion"/>
+<img src="./layoutsuggestion.png" alt="Layout Suggestion"/>
