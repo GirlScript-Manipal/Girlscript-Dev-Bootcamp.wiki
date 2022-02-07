@@ -13,4 +13,5 @@ There are some concepts in CSS that are incredibly important to get a grasp of t
 You can be stuck learning javascript forever or learn the aspects of it which, while important, do not translate to application in the web development world. I recommend not getting too stuck with JavaScript cause it can be vast and honestly a nightmare, just move on with further stuff after these resources below.
 
 * [Video Resource](https://www.youtube.com/watch?v=ResWVWI333o)- covers the more web dev-y aspect, do try to code-along the mini-projects towards the end
+* [ES6](https://www.w3schools.com/js/js_es6.asp)- very imp to go through
 * [Understand DOM](https://www.youtube.com/watch?v=KShnPYN-voI)- V quick video, though do eeparately look into the **methods** he mentions in the video
