@@ -15,3 +15,18 @@ You can be stuck learning javascript forever or learn the aspects of it which, w
 * [Video Resource](https://www.youtube.com/watch?v=ResWVWI333o)- covers the more web dev-y aspect, do try to code-along the mini-projects towards the end
 * [ES6](https://www.w3schools.com/js/js_es6.asp)- very imp to go through
 * [Understand DOM](https://www.youtube.com/watch?v=KShnPYN-voI)- V quick video, though do eeparately look into the **methods** he mentions in the video
+
+# Task 3: Simple Project
+
+Make a quiz app using HTML, CSS, Javascript. Pre-self explanatory. A screen with a question on top and MCQs below it.
+
+Suggested Features:
+* Some sort of visual change if the correct answer is marked or the incorrect one is. (eg: Make bg green for correct, red for wrong)
+* Start button -> Question -> Game Over Screen.
+
+You can [use this video](https://youtu.be/riDzcEQbX6k) to learn how to do it but please do not replicate, no ctrl c no ctrl v, I'll know. Understand the concepts.
+
+If you find this easy, and it honestly shouldn't be too difficult since I'm providing a video resource, try tweaking it by adding features. Make it a multi-question quiz or multiple-choice quiz or quiz with images or sounds in its options. Have fun with it and explore.
+
+Always appreciate good UIs so put some effort into that too.
+Good luck.
