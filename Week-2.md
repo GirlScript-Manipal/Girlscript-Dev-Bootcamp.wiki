@@ -20,7 +20,7 @@ You can be stuck learning javascript forever or learn the aspects of it which, w
 
 Make a quiz app using HTML, CSS, Javascript. Pre-self explanatory. A screen with a question on top and MCQs below it.
 
-Suggested Features:
+REQUIRED Features:
 * Some sort of visual change if the correct answer is marked or the incorrect one is. (eg: Make bg green for correct, red for wrong)
 * Start button -> Question -> Game Over Screen.
 
