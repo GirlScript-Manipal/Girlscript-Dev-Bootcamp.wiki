@@ -10,3 +10,8 @@ npx create-react-app my-app
 cd my-app
 npm start
 ```
+# Task 2: Learn React
+
+* Watch videos 1 through 10: [Youtube Resource](https://www.youtube.com/playlist?list=PLC3y8-rFHvwgg3vaYJgHGnModB54rxOk3)
+* Read [Article](https://medium.com/the-codelog/intro-to-react-js-a37696fd99af)
+* Most importantly, go through the [documentation](https://reactjs.org/docs/hello-world.html)
