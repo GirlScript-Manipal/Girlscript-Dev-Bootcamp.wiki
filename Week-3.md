@@ -15,3 +15,13 @@ npm start
 * Watch videos 1 through 10: [Youtube Resource](https://www.youtube.com/playlist?list=PLC3y8-rFHvwgg3vaYJgHGnModB54rxOk3)
 * Read [Article](https://medium.com/the-codelog/intro-to-react-js-a37696fd99af)
 * Most importantly, go through the [documentation](https://reactjs.org/docs/hello-world.html)
+
+# Task 3: Mini Project
+
+You can make a portfolio website for yourself. Check this repo for [inspiration.](https://github.com/emmabostian/developer-portfolios)
+
+OR
+
+
+
+
