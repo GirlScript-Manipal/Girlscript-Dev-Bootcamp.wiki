@@ -22,6 +22,7 @@ You can make a portfolio website for yourself. Check this repo for [inspiration.
 
 OR
 
+You can follow along and implement [this video](https://www.youtube.com/watch?v=E1E08i2UJGI) which implements a todo application using react hooks. (Don't get intimidated, it's super easy, just pay attention and keep the react docs handy to refer to in case he doesn't explain anything well.) 
 
 
 
